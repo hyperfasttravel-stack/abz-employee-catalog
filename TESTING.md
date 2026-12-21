@@ -1,6 +1,11 @@
 
 ## 2.3 `TESTING.md`
 
+# Testing Notes — ABZ Employee Catalog
+
+**Версия:** 1.0.0  
+**Дата:** 2026-12-21
+
 ```markdown
 # Testing Notes — ABZ Employee Catalog
 
