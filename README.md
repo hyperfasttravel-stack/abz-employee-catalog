@@ -71,6 +71,18 @@ python manage.py runserver
 ## Тестирование
 Подробности проверки и известные ограничения — в [TESTING.md](./TESTING.md).
 
+## 📸 Скриншоты интерфейса
+
+<p align="center">
+  <img src="screenshots/1.PNG" width="420" />
+  <img src="screenshots/2.PNG" width="420" />
+  <img src="screenshots/3.PNG" width="420" />
+  <img src="screenshots/4.PNG" width="420" />
+  <img src="screenshots/5.PNG" width="420" />
+  <img src="screenshots/6.PNG" width="420" />
+  <img src="screenshots/7.PNG" width="420" />
+</p>
+
 ## Лицензия
 Проект распространяется по лицензии MIT. Подробности — в файле [LICENSE](./LICENSE).
 
